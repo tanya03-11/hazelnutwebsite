@@ -1,0 +1,1492 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hazelnut Haven - Premium Hazelnuts & Delicacies</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <script>tailwind.config={theme:{extend:{colors:{primary:'#8B5A2B',secondary:'#D2B48C'},borderRadius:{'none':'0px','sm':'4px',DEFAULT:'8px','md':'12px','lg':'16px','xl':'20px','2xl':'24px','3xl':'32px','full':'9999px','button':'8px'}}}}</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css">
+    <style>
+        :where([class^="ri-"])::before { content: "\f3c2"; }
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+        .hero-section {
+            background-image: url('https://readdy.ai/api/search-image?query=Premium%20hazelnuts%20on%20a%20wooden%20surface%20with%20soft%20natural%20light%2C%20warm%20tones%2C%20some%20hazelnuts%20cracked%20open%20showing%20their%20creamy%20interior%2C%20some%20whole%20hazelnuts%20with%20their%20rich%20brown%20shells%2C%20arranged%20artistically%20with%20leaves%20and%20small%20branches%2C%20professional%20food%20photography%20with%20shallow%20depth%20of%20field&width=1920&height=1080&seq=1&orientation=landscape');
+            background-size: cover;
+            background-position: center;
+        }
+        .hero-content {
+            background: linear-gradient(90deg, rgba(255,255,255,0.9) 0%, rgba(255,255,255,0.8) 50%, rgba(255,255,255,0) 100%);
+        }
+        input[type="number"]::-webkit-inner-spin-button,
+        input[type="number"]::-webkit-outer-spin-button {
+            -webkit-appearance: none;
+            margin: 0;
+        }
+        .custom-checkbox {
+            position: relative;
+            padding-left: 30px;
+            cursor: pointer;
+            user-select: none;
+        }
+        .custom-checkbox input {
+            position: absolute;
+            opacity: 0;
+            cursor: pointer;
+        }
+        .checkmark {
+            position: absolute;
+            top: 0;
+            left: 0;
+            height: 20px;
+            width: 20px;
+            background-color: #fff;
+            border: 2px solid #8B5A2B;
+            border-radius: 4px;
+        }
+        .custom-checkbox input:checked ~ .checkmark {
+            background-color: #8B5A2B;
+        }
+        .checkmark:after {
+            content: "";
+            position: absolute;
+            display: none;
+        }
+        .custom-checkbox input:checked ~ .checkmark:after {
+            display: block;
+        }
+        .custom-checkbox .checkmark:after {
+            left: 6px;
+            top: 2px;
+            width: 5px;
+            height: 10px;
+            border: solid white;
+            border-width: 0 2px 2px 0;
+            transform: rotate(45deg);
+        }
+        .switch {
+            position: relative;
+            display: inline-block;
+            width: 50px;
+            height: 24px;
+        }
+        .switch input {
+            opacity: 0;
+            width: 0;
+            height: 0;
+        }
+        .slider {
+            position: absolute;
+            cursor: pointer;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-color: #ccc;
+            transition: .4s;
+            border-radius: 24px;
+        }
+        .slider:before {
+            position: absolute;
+            content: "";
+            height: 18px;
+            width: 18px;
+            left: 3px;
+            bottom: 3px;
+            background-color: white;
+            transition: .4s;
+            border-radius: 50%;
+        }
+        input:checked + .slider {
+            background-color: #8B5A2B;
+        }
+        input:checked + .slider:before {
+            transform: translateX(26px);
+        }
+        .range-slider {
+            -webkit-appearance: none;
+            width: 100%;
+            height: 6px;
+            border-radius: 5px;
+            background: #d3d3d3;
+            outline: none;
+        }
+        .range-slider::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            appearance: none;
+            width: 18px;
+            height: 18px;
+            border-radius: 50%;
+            background: #8B5A2B;
+            cursor: pointer;
+        }
+        .range-slider::-moz-range-thumb {
+            width: 18px;
+            height: 18px;
+            border-radius: 50%;
+            background: #8B5A2B;
+            cursor: pointer;
+        }
+        .tab-button.active {
+            background-color: #8B5A2B;
+            color: white;
+        }
+        .tab-content {
+            display: none;
+        }
+        .tab-content.active {
+            display: block;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Header & Navigation -->
+    <header class="fixed w-full z-50 transition-all duration-300" id="header">
+        <div class="container mx-auto px-4 py-3 flex items-center justify-between">
+            <div class="w-1/3 flex justify-start">
+                <div class="md:hidden w-10 h-10 flex items-center justify-center cursor-pointer" id="mobileMenuButton">
+                    <i class="ri-menu-line text-xl"></i>
+                </div>
+                <nav class="hidden md:flex items-center space-x-6">
+                    <a href="#" class="text-white hover:text-primary font-medium transition">Home</a>
+                    <a href="#products" class="text-white hover:text-primary font-medium transition">Products</a>
+                    <a href="#process" class="text-white hover:text-primary font-medium transition">Process</a>
+                </nav>
+            </div>
+            
+            <div class="flex justify-center">
+                <!-- <a href="#" class="font-['Pacifico'] text-2xl md:text-3xl text-white">logo</a> -->
+            </div>
+            
+            <div class="w-1/3 flex justify-end items-center space-x-4">
+                <nav class="hidden md:flex items-center space-x-6">
+                    <a href="#sustainability" class="text-white hover:text-primary font-medium transition">Sustainability</a>
+                    <a href="#shop" class="text-white hover:text-primary font-medium transition">Shop</a>
+                    <a href="#contact" class="text-white hover:text-primary font-medium transition">Contact</a>
+                </nav>
+                
+                <div class="w-10 h-10 flex items-center justify-center cursor-pointer" id="searchButton">
+                    <i class="ri-search-line text-xl text-white"></i>
+                </div>
+                
+                <div class="w-10 h-10 flex items-center justify-center cursor-pointer relative" id="cartButton">
+                    <i class="ri-shopping-cart-2-line text-xl text-white"></i>
+                    <span class="absolute -top-1 -right-1 bg-primary text-white text-xs w-5 h-5 flex items-center justify-center rounded-full">0</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="fixed inset-0 bg-black bg-opacity-80 z-50 hidden" id="mobileMenu">
+        <div class="h-full w-4/5 max-w-sm bg-white p-5 overflow-y-auto">
+            <div class="flex justify-between items-center mb-8">
+                <a href="#" class="font-['Pacifico'] text-2xl text-primary">logo</a>
+                <div class="w-10 h-10 flex items-center justify-center cursor-pointer" id="closeMenu">
+                    <i class="ri-close-line text-2xl"></i>
+                </div>
+            </div>
+            <nav class="flex flex-col space-y-4">
+                <a href="#" class="py-2 border-b border-gray-100 text-gray-800 hover:text-primary font-medium">Home</a>
+                <a href="#products" class="py-2 border-b border-gray-100 text-gray-800 hover:text-primary font-medium">Products</a>
+                <a href="#process" class="py-2 border-b border-gray-100 text-gray-800 hover:text-primary font-medium">Process</a>
+                <a href="#sustainability" class="py-2 border-b border-gray-100 text-gray-800 hover:text-primary font-medium">Sustainability</a>
+                <a href="#shop" class="py-2 border-b border-gray-100 text-gray-800 hover:text-primary font-medium">Shop</a>
+                <a href="#contact" class="py-2 text-gray-800 hover:text-primary font-medium">Contact</a>
+            </nav>
+        </div>
+    </div>
+
+    <!-- Search Overlay -->
+    <div class="fixed inset-0 bg-black bg-opacity-80 z-50 hidden items-center justify-center" id="searchOverlay">
+        <div class="w-full max-w-2xl px-4">
+            <div class="bg-white rounded-lg p-6">
+                <div class="flex justify-between items-center mb-4">
+                    <h3 class="text-xl font-semibold">Search Products</h3>
+                    <div class="w-10 h-10 flex items-center justify-center cursor-pointer" id="closeSearch">
+                        <i class="ri-close-line text-2xl"></i>
+                    </div>
+                </div>
+                <div class="relative">
+                    <input type="text" placeholder="Search for hazelnuts, spreads, gifts..." class="w-full p-4 pr-12 border-none bg-gray-100 rounded focus:outline-none focus:ring-2 focus:ring-primary">
+                    <div class="absolute right-4 top-1/2 transform -translate-y-1/2 w-6 h-6 flex items-center justify-center">
+                        <i class="ri-search-line text-gray-500"></i>
+                    </div>
+                </div>
+                <div class="mt-4">
+                    <h4 class="font-medium mb-2">Popular Searches:</h4>
+                    <div class="flex flex-wrap gap-2">
+                        <button class="px-3 py-1 bg-gray-100 hover:bg-gray-200 rounded-full text-sm !rounded-button whitespace-nowrap">Roasted Hazelnuts</button>
+                        <button class="px-3 py-1 bg-gray-100 hover:bg-gray-200 rounded-full text-sm !rounded-button whitespace-nowrap">Gift Boxes</button>
+                        <button class="px-3 py-1 bg-gray-100 hover:bg-gray-200 rounded-full text-sm !rounded-button whitespace-nowrap">Hazelnut Spread</button>
+                        <button class="px-3 py-1 bg-gray-100 hover:bg-gray-200 rounded-full text-sm !rounded-button whitespace-nowrap">Organic</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Cart Sidebar -->
+    <div class="fixed inset-y-0 right-0 w-full max-w-md bg-white shadow-xl z-50 transform translate-x-full transition-transform duration-300" id="cartSidebar">
+        <div class="h-full flex flex-col">
+            <div class="p-4 border-b flex justify-between items-center">
+                <h3 class="text-xl font-semibold">Your Cart</h3>
+                <div class="w-10 h-10 flex items-center justify-center cursor-pointer" id="closeCart">
+                    <i class="ri-close-line text-2xl"></i>
+                </div>
+            </div>
+            
+            <div class="flex-1 overflow-y-auto p-4" id="cartItems">
+                <div class="text-center py-16 text-gray-500">
+                    <div class="w-16 h-16 mx-auto mb-4 flex items-center justify-center">
+                        <i class="ri-shopping-cart-line text-4xl"></i>
+                    </div>
+                    <p class="mb-4">Your cart is empty</p>
+                    <button class="bg-primary text-white px-6 py-2 rounded !rounded-button whitespace-nowrap">Shop Now</button>
+                </div>
+            </div>
+            
+            <div class="p-4 border-t">
+                <div class="flex justify-between mb-4">
+                    <span class="font-medium">Subtotal:</span>
+                    <span class="font-semibold">$0.00</span>
+                </div>
+                <button class="w-full bg-primary text-white py-3 rounded font-medium mb-2 !rounded-button whitespace-nowrap">Checkout</button>
+                <button class="w-full border border-gray-300 py-3 rounded font-medium !rounded-button whitespace-nowrap">View Cart</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero-section h-screen flex items-center">
+        <div class="container mx-auto px-4">
+            <div class="hero-content max-w-2xl py-16 px-8 md:px-12">
+                <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 mb-4">Premium Hazelnuts from Nature to Table</h1>
+                <p class="text-lg text-gray-700 mb-8">Discover our selection of carefully harvested hazelnuts, grown with passion and processed with precision since 1985.</p>
+                <div class="flex flex-wrap gap-4">
+                    <button class="bg-primary text-white px-8 py-3 rounded-lg font-medium hover:bg-opacity-90 transition !rounded-button whitespace-nowrap">Shop Now</button>
+                    <button class="bg-white border border-primary text-primary px-8 py-3 rounded-lg font-medium hover:bg-gray-50 transition !rounded-button whitespace-nowrap">Our Story</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Categories -->
+    <section id="products" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Our Hazelnut Varieties</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">We carefully select the finest hazelnuts and process them with traditional methods to preserve their natural flavor and nutritional benefits.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Raw Hazelnuts -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-md hover:shadow-lg transition">
+                    <div class="h-64 overflow-hidden">
+                        <img src="https://readdy.ai/api/search-image?query=Raw%20hazelnuts%20in%20their%20shells%20and%20some%20shelled%2C%20arranged%20on%20a%20wooden%20surface%20with%20soft%20natural%20lighting%2C%20showing%20the%20texture%20and%20natural%20color%20of%20hazelnuts%2C%20high-quality%20food%20photography%20with%20shallow%20depth%20of%20field%2C%20neutral%20background&width=600&height=400&seq=2&orientation=landscape" alt="Raw Hazelnuts" class="w-full h-full object-cover object-top transition-transform duration-500 hover:scale-105">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Raw Hazelnuts</h3>
+                        <p class="text-gray-600 mb-4">Our raw hazelnuts are harvested at peak ripeness, preserving their natural flavor and nutritional benefits.</p>
+                        <button class="text-primary font-medium flex items-center !rounded-button whitespace-nowrap">
+                            Learn More
+                            <div class="w-5 h-5 ml-1 flex items-center justify-center">
+                                <i class="ri-arrow-right-line"></i>
+                            </div>
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Roasted Hazelnuts -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-md hover:shadow-lg transition">
+                    <div class="h-64 overflow-hidden">
+                        <img src="https://readdy.ai/api/search-image?query=Roasted%20hazelnuts%20with%20rich%20brown%20color%2C%20some%20whole%20and%20some%20cracked%2C%20arranged%20on%20a%20rustic%20wooden%20board%20with%20a%20warm%20golden%20glow%2C%20showing%20the%20toasted%20surface%20and%20texture%2C%20high-quality%20food%20photography%20with%20professional%20lighting%2C%20neutral%20background&width=600&height=400&seq=3&orientation=landscape" alt="Roasted Hazelnuts" class="w-full h-full object-cover object-top transition-transform duration-500 hover:scale-105">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Roasted Hazelnuts</h3>
+                        <p class="text-gray-600 mb-4">Slow-roasted to perfection, our hazelnuts develop a rich, aromatic flavor that enhances their natural sweetness.</p>
+                        <button class="text-primary font-medium flex items-center !rounded-button whitespace-nowrap">
+                            Learn More
+                            <div class="w-5 h-5 ml-1 flex items-center justify-center">
+                                <i class="ri-arrow-right-line"></i>
+                            </div>
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Flavored Hazelnuts -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-md hover:shadow-lg transition">
+                    <div class="h-64 overflow-hidden">
+                        <img src="https://readdy.ai/api/search-image?query=Flavored%20hazelnuts%20with%20various%20seasonings%20like%20chocolate%2C%20cinnamon%2C%20and%20sea%20salt%2C%20arranged%20in%20small%20bowls%20on%20a%20wooden%20table%2C%20showing%20the%20different%20coatings%20and%20textures%2C%20high-quality%20food%20photography%20with%20professional%20lighting%2C%20neutral%20background&width=600&height=400&seq=4&orientation=landscape" alt="Flavored Hazelnuts" class="w-full h-full object-cover object-top transition-transform duration-500 hover:scale-105">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Flavored Hazelnuts</h3>
+                        <p class="text-gray-600 mb-4">Experience our hazelnuts in a variety of gourmet flavors, from sweet honey to savory truffle and spicy chili.</p>
+                        <button class="text-primary font-medium flex items-center !rounded-button whitespace-nowrap">
+                            Learn More
+                            <div class="w-5 h-5 ml-1 flex items-center justify-center">
+                                <i class="ri-arrow-right-line"></i>
+                            </div>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bestsellers Carousel -->
+    <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Bestsellers</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Our most popular products loved by customers around the world.</p>
+            </div>
+            
+            <div class="relative">
+                <div class="overflow-hidden" id="bestsellersContainer">
+                    <div class="flex transition-transform duration-500 ease-in-out" id="bestsellersSlider">
+                        <!-- Product 1 -->
+                        <div class="w-full md:w-1/2 lg:w-1/3 xl:w-1/4 flex-shrink-0 px-3">
+                            <div class="bg-white rounded-lg overflow-hidden shadow-md hover:shadow-lg transition">
+                                <div class="relative">
+                                    <div class="absolute top-2 right-2 bg-primary text-white text-xs px-2 py-1 rounded">Bestseller</div>
+                                    <div class="h-64 overflow-hidden">
+                                        <img src="https://readdy.ai/api/search-image?query=Premium%20organic%20roasted%20hazelnuts%20in%20a%20glass%20jar%20with%20a%20wooden%20lid%2C%20arranged%20on%20a%20rustic%20wooden%20surface%20with%20some%20loose%20hazelnuts%20around%20it%2C%20soft%20natural%20lighting%2C%20high-quality%20product%20photography&width=600&height=600&seq=5&orientation=squarish" alt="Organic Roasted Hazelnuts" class="w-full h-full object-cover object-top transition-transform duration-500 hover:scale-105">
+                                    </div>
+                                </div>
+                                <div class="p-4">
+                                    <div class="flex text-yellow-400 mb-2">
+                                        <i class="ri-star-fill"></i>
+                                        <i class="ri-star-fill"></i>
+                                        <i class="ri-star-fill"></i>
+                                        <i class="ri-star-fill"></i>
+                                        <i class="ri-star-half-fill"></i>
+                                        <span class="text-gray-500 text-sm ml-1">(128)</span>
+                                    </div>
+                                    <h3 class="font-medium mb-1">Organic Roasted Hazelnuts</h3>
+                                    <p class="text-gray-500 text-sm mb-2">250g Jar</p>
+                                    <div class="flex justify-between items-center">
+                                        <span class="font-semibold">Rs.599</span>
+                                        <button class="bg-primary text-white p-2 rounded !rounded-button whitespace-nowrap">Add to Cart</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Product 2 -->
+                        <div class="w-full md:w-1/2 lg:w-1/3 xl:w-1/4 flex-shrink-0 px-3">
+                            <div class="bg-white rounded-lg overflow-hidden shadow-md hover:shadow-lg transition">
+                                <div class="relative">
+                                    <div class="absolute top-2 right-2 bg-primary text-white text-xs px-2 py-1 rounded">Bestseller</div>
+                                    <div class="h-64 overflow-hidden">
+                                        <img src="https://readdy.ai/api/search-image?query=Premium%20hazelnut%20chocolate%20spread%20in%20a%20glass%20jar%20with%20a%20wooden%20spoon%2C%20some%20hazelnuts%20and%20chocolate%20pieces%20around%20it%2C%20on%20a%20marble%20surface%2C%20soft%20natural%20lighting%2C%20high-quality%20product%20photography&width=600&height=600&seq=6&orientation=squarish" alt="Hazelnut Chocolate Spread" class="w-full h-full object-cover object-top transition-transform duration-500 hover:scale-105">
+                                    </div>
+                                </div>
+                                <div class="p-4">
+                                    <div class="flex text-yellow-400 mb-2">
+                                        <i class="ri-star-fill"></i>
+                                        <i class="ri-star-fill"></i>
+                                        <i class="ri-star-fill"></i>
+                                        <i class="ri-star-fill"></i>
+                                        <i class="ri-star-fill"></i>
+                                        <span class="text-gray-500 text-sm ml-1">(256)</span>
+                                    </div>
+                                    <h3 class="font-medium mb-1">Hazelnut Chocolate Spread</h3>
+                                    <p class="text-gray-500 text-sm mb-2">350g Jar</p>
+                                    <div class="flex justify-between items-center">
+                                        <span class="font-semibold">Rs.699</span>
+                                        <button class="bg-primary text-white p-2 rounded !rounded-button whitespace-nowrap">Add to Cart</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Product 3 -->
+                        <div class="w-full md:w-1/2 lg:w-1/3 xl:w-1/4 flex-shrink-0 px-3">
+                            <div class="bg-white rounded-lg overflow-hidden shadow-md hover:shadow-lg transition">
+                                <div class="relative">
+                                    <div class="absolute top-2 right-2 bg-primary text-white text-xs px-2 py-1 rounded">Bestseller</div>
+                                    <div class="h-64 overflow-hidden">
+                                        <img src="https://readdy.ai/api/search-image?query=Chocolate%20covered%20hazelnuts%20in%20an%20elegant%20gift%20box%2C%20some%20loose%20on%20a%20marble%20surface%2C%20showing%20the%20glossy%20chocolate%20coating%20and%20some%20with%20the%20hazelnut%20visible%2C%20soft%20natural%20lighting%2C%20high-quality%20product%20photography&width=600&height=600&seq=7&orientation=squarish" alt="Chocolate Covered Hazelnuts" class="w-full h-full object-cover object-top transition-transform duration-500 hover:scale-105">
+                                    </div>
+                                </div>
+                                <div class="p-4">
+                                    <div class="flex text-yellow-400 mb-2">
+                                        <i class="ri-star-fill"></i>
+                                        <i class="ri-star-fill"></i>
+                                        <i class="ri-star-fill"></i>
+                                        <i class="ri-star-fill"></i>
+                                        <i class="ri-star-line"></i>
+                                        <span class="text-gray-500 text-sm ml-1">(92)</span>
+                                    </div>
+                                    <h3 class="font-medium mb-1">Chocolate Covered Hazelnuts</h3>
+                                    <p class="text-gray-500 text-sm mb-2">200g Box</p>
+                                    <div class="flex justify-between items-center">
+                                        <span class="font-semibold">Rs.899</span>
+                                        <button class="bg-primary text-white p-2 rounded !rounded-button whitespace-nowrap">Add to Cart</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Product 4 -->
+                        <div class="w-full md:w-1/2 lg:w-1/3 xl:w-1/4 flex-shrink-0 px-3">
+                            <div class="bg-white rounded-lg overflow-hidden shadow-md hover:shadow-lg transition">
+                                <div class="relative">
+                                    <div class="absolute top-2 right-2 bg-primary text-white text-xs px-2 py-1 rounded">Bestseller</div>
+                                    <div class="h-64 overflow-hidden">
+                                        <img src="https://readdy.ai/api/search-image?query=Premium%20hazelnut%20butter%20in%20a%20glass%20jar%20with%20a%20wooden%20lid%2C%20some%20hazelnuts%20scattered%20around%2C%20on%20a%20wooden%20surface%2C%20soft%20natural%20lighting%20showing%20the%20creamy%20texture%2C%20high-quality%20product%20photography&width=600&height=600&seq=8&orientation=squarish" alt="Hazelnut Butter" class="w-full h-full object-cover object-top transition-transform duration-500 hover:scale-105">
+                                    </div>
+                                </div>
+                                <div class="p-4">
+                                    <div class="flex text-yellow-400 mb-2">
+                                        <i class="ri-star-fill"></i>
+                                        <i class="ri-star-fill"></i>
+                                        <i class="ri-star-fill"></i>
+                                        <i class="ri-star-fill"></i>
+                                        <i class="ri-star-half-fill"></i>
+                                        <span class="text-gray-500 text-sm ml-1">(168)</span>
+                                    </div>
+                                    <h3 class="font-medium mb-1">Hazelnut Butter</h3>
+                                    <p class="text-gray-500 text-sm mb-2">300g Jar</p>
+                                    <div class="flex justify-between items-center">
+                                        <span class="font-semibold">Rs.999</span>
+                                        <button class="bg-primary text-white p-2 rounded !rounded-button whitespace-nowrap">Add to Cart</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Product 5 -->
+                        <div class="w-full md:w-1/2 lg:w-1/3 xl:w-1/4 flex-shrink-0 px-3">
+                            <div class="bg-white rounded-lg overflow-hidden shadow-md hover:shadow-lg transition">
+                                <div class="relative">
+                                    <div class="absolute top-2 right-2 bg-primary text-white text-xs px-2 py-1 rounded">Bestseller</div>
+                                    <div class="h-64 overflow-hidden">
+                                        <img src="https://readdy.ai/api/search-image?query=Hazelnut%20gift%20basket%20with%20various%20hazelnut%20products%20arranged%20beautifully%2C%20including%20jars%20of%20spread%2C%20packages%20of%20nuts%2C%20and%20chocolates%2C%20wrapped%20in%20transparent%20cellophane%20with%20a%20ribbon%2C%20on%20a%20wooden%20surface%2C%20soft%20natural%20lighting%2C%20high-quality%20product%20photography&width=600&height=600&seq=9&orientation=squarish" alt="Hazelnut Gift Basket" class="w-full h-full object-cover object-top transition-transform duration-500 hover:scale-105">
+                                    </div>
+                                </div>
+                                <div class="p-4">
+                                    <div class="flex text-yellow-400 mb-2">
+                                        <i class="ri-star-fill"></i>
+                                        <i class="ri-star-fill"></i>
+                                        <i class="ri-star-fill"></i>
+                                        <i class="ri-star-fill"></i>
+                                        <i class="ri-star-line"></i>
+                                        <span class="text-gray-500 text-sm ml-1">(84)</span>
+                                    </div>
+                                    <h3 class="font-medium mb-1">Hazelnut Gift Basket</h3>
+                                    <p class="text-gray-500 text-sm mb-2">Assorted Products</p>
+                                    <div class="flex justify-between items-center">
+                                        <span class="font-semibold">$39.99</span>
+                                        <button class="bg-primary text-white p-2 rounded !rounded-button whitespace-nowrap">Add to Cart</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <button class="absolute top-1/2 left-0 transform -translate-y-1/2 -translate-x-1/2 bg-white shadow-md rounded-full w-12 h-12 flex items-center justify-center z-10 focus:outline-none md:-translate-x-0" id="prevBtn">
+                    <i class="ri-arrow-left-s-line text-2xl text-gray-600"></i>
+                </button>
+                
+                <button class="absolute top-1/2 right-0 transform -translate-y-1/2 translate-x-1/2 bg-white shadow-md rounded-full w-12 h-12 flex items-center justify-center z-10 focus:outline-none md:translate-x-0" id="nextBtn">
+                    <i class="ri-arrow-right-s-line text-2xl text-gray-600"></i>
+                </button>
+            </div>
+            
+            <div class="flex justify-center mt-8">
+                <div class="flex space-x-2" id="carouselDots">
+                    <button class="w-3 h-3 rounded-full bg-primary" data-index="0"></button>
+                    <button class="w-3 h-3 rounded-full bg-gray-300" data-index="1"></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Production Process -->
+    <section id="process" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Our Production Process</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">From harvest to packaging, we maintain the highest standards to ensure quality and freshness.</p>
+            </div>
+            
+            <div class="relative">
+                <div class="hidden md:block absolute left-1/2 top-0 bottom-0 w-1 bg-gray-200 transform -translate-x-1/2"></div>
+                
+                <div class="space-y-12 md:space-y-0">
+                    <!-- Step 1 -->
+                    <div class="md:flex items-center">
+                        <div class="md:w-1/2 md:pr-12 md:text-right mb-6 md:mb-0">
+                            <h3 class="text-xl font-semibold mb-2">Careful Harvesting</h3>
+                            <p class="text-gray-600">Our hazelnuts are harvested at peak ripeness, ensuring optimal flavor and nutritional value.</p>
+                        </div>
+                        <div class="md:w-14 relative flex justify-center">
+                            <div class="w-10 h-10 bg-primary rounded-full flex items-center justify-center text-white font-bold z-10">1</div>
+                        </div>
+                        <div class="md:w-1/2 md:pl-12">
+                            <img src="https://readdy.ai/api/search-image?query=Hazelnut%20harvesting%20process%20in%20an%20orchard%2C%20workers%20carefully%20picking%20hazelnuts%20from%20trees%2C%20with%20baskets%20of%20freshly%20harvested%20hazelnuts%2C%20natural%20sunlight%20filtering%20through%20trees%2C%20professional%20agricultural%20photography&width=600&height=400&seq=10&orientation=landscape" alt="Harvesting Process" class="rounded-lg shadow-md w-full">
+                        </div>
+                    </div>
+                    
+                    <!-- Step 2 -->
+                    <div class="md:flex items-center">
+                        <div class="md:w-1/2 md:pr-12 order-2 md:order-1">
+                            <img src="https://readdy.ai/api/search-image?query=Hazelnut%20sorting%20and%20cleaning%20process%20in%20a%20modern%20factory%2C%20with%20machinery%20sorting%20hazelnuts%20by%20size%20and%20quality%2C%20workers%20overseeing%20the%20process%2C%20clean%20industrial%20environment%2C%20professional%20industrial%20photography&width=600&height=400&seq=11&orientation=landscape" alt="Sorting Process" class="rounded-lg shadow-md w-full">
+                        </div>
+                        <div class="md:w-14 relative flex justify-center order-1 md:order-2">
+                            <div class="w-10 h-10 bg-primary rounded-full flex items-center justify-center text-white font-bold z-10">2</div>
+                        </div>
+                        <div class="md:w-1/2 md:pl-12 md:text-left mb-6 md:mb-0 order-1 md:order-3">
+                            <h3 class="text-xl font-semibold mb-2">Sorting & Cleaning</h3>
+                            <p class="text-gray-600">Each hazelnut is carefully sorted and cleaned to ensure only the highest quality makes it to your table.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Step 3 -->
+                    <div class="md:flex items-center">
+                        <div class="md:w-1/2 md:pr-12 md:text-right mb-6 md:mb-0">
+                            <h3 class="text-xl font-semibold mb-2">Artisanal Processing</h3>
+                            <p class="text-gray-600">Our hazelnuts are processed using traditional methods that preserve their natural flavor and nutritional benefits.</p>
+                        </div>
+                        <div class="md:w-14 relative flex justify-center">
+                            <div class="w-10 h-10 bg-primary rounded-full flex items-center justify-center text-white font-bold z-10">3</div>
+                        </div>
+                        <div class="md:w-1/2 md:pl-12">
+                            <img src="https://readdy.ai/api/search-image?query=Hazelnut%20processing%20in%20a%20traditional%20factory%2C%20with%20roasting%20machines%20and%20workers%20carefully%20monitoring%20the%20process%2C%20some%20hazelnuts%20being%20processed%20in%20the%20background%2C%20warm%20lighting%20highlighting%20the%20artisanal%20nature%2C%20professional%20industrial%20photography&width=600&height=400&seq=12&orientation=landscape" alt="Processing" class="rounded-lg shadow-md w-full">
+                        </div>
+                    </div>
+                    
+                    <!-- Step 4 -->
+                    <div class="md:flex items-center">
+                        <div class="md:w-1/2 md:pr-12 order-2 md:order-1">
+                            <img src="https://readdy.ai/api/search-image?query=Quality%20control%20of%20hazelnuts%20in%20a%20modern%20laboratory%2C%20technicians%20in%20white%20coats%20examining%20and%20testing%20hazelnuts%20for%20quality%2C%20with%20scientific%20equipment%20and%20computer%20monitors%2C%20clean%20bright%20environment%2C%20professional%20industrial%20photography&width=600&height=400&seq=13&orientation=landscape" alt="Quality Control" class="rounded-lg shadow-md w-full">
+                        </div>
+                        <div class="md:w-14 relative flex justify-center order-1 md:order-2">
+                            <div class="w-10 h-10 bg-primary rounded-full flex items-center justify-center text-white font-bold z-10">4</div>
+                        </div>
+                        <div class="md:w-1/2 md:pl-12 md:text-left mb-6 md:mb-0 order-1 md:order-3">
+                            <h3 class="text-xl font-semibold mb-2">Quality Control</h3>
+                            <p class="text-gray-600">Rigorous testing ensures that every product meets our strict quality standards before packaging.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Step 5 -->
+                    <div class="md:flex items-center">
+                        <div class="md:w-1/2 md:pr-12 md:text-right mb-6 md:mb-0">
+                            <h3 class="text-xl font-semibold mb-2">Careful Packaging</h3>
+                            <p class="text-gray-600">Our products are packaged in eco-friendly materials that preserve freshness and reduce environmental impact.</p>
+                        </div>
+                        <div class="md:w-14 relative flex justify-center">
+                            <div class="w-10 h-10 bg-primary rounded-full flex items-center justify-center text-white font-bold z-10">5</div>
+                        </div>
+                        <div class="md:w-1/2 md:pl-12">
+                            <img src="https://readdy.ai/api/search-image?query=Hazelnut%20packaging%20process%20in%20a%20modern%20facility%2C%20workers%20carefully%20packaging%20hazelnuts%20in%20eco-friendly%20jars%20and%20packages%2C%20conveyor%20belt%20with%20finished%20products%2C%20clean%20industrial%20environment%2C%20professional%20industrial%20photography&width=600&height=400&seq=14&orientation=landscape" alt="Packaging" class="rounded-lg shadow-md w-full">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Delicacies Section -->
+    <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Hazelnut Delicacies</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Discover our gourmet hazelnut creations, crafted with passion and expertise.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Gourmet Hazelnut Spreads -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-md hover:shadow-lg transition">
+                    <div class="h-48 overflow-hidden">
+                        <img src="https://readdy.ai/api/search-image?query=Gourmet%20hazelnut%20spreads%20in%20elegant%20glass%20jars%2C%20different%20varieties%20like%20chocolate%2C%20vanilla%2C%20and%20caramel%2C%20arranged%20on%20a%20wooden%20board%20with%20some%20hazelnuts%20scattered%20around%2C%20soft%20natural%20lighting%2C%20high-quality%20food%20photography&width=600&height=400&seq=15&orientation=landscape" alt="Gourmet Hazelnut Spreads" class="w-full h-full object-cover object-top transition-transform duration-500 hover:scale-105">
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-semibold mb-2">Gourmet Hazelnut Spreads</h3>
+                        <p class="text-gray-600 text-sm mb-3">Indulge in our creamy hazelnut spreads, available in chocolate, vanilla, and caramel flavors.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-primary font-medium">Rs.499</span>
+                            <button class="bg-primary text-white px-3 py-1 rounded text-sm !rounded-button whitespace-nowrap">Shop Now</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Chocolate-Covered Hazelnuts -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-md hover:shadow-lg transition">
+                    <div class="h-48 overflow-hidden">
+                        <img src="https://readdy.ai/api/search-image?query=Assorted%20chocolate-covered%20hazelnuts%20with%20different%20coatings%20like%20dark%20chocolate%2C%20milk%20chocolate%2C%20and%20white%20chocolate%20with%20sprinkles%2C%20arranged%20in%20elegant%20packaging%2C%20some%20loose%20showing%20the%20inside%2C%20soft%20natural%20lighting%2C%20high-quality%20food%20photography&width=600&height=400&seq=16&orientation=landscape" alt="Chocolate-Covered Hazelnuts" class="w-full h-full object-cover object-top transition-transform duration-500 hover:scale-105">
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-semibold mb-2">Chocolate-Covered Hazelnuts</h3>
+                        <p class="text-gray-600 text-sm mb-3">Our premium hazelnuts enrobed in fine Belgian chocolate, available in dark, milk, and white varieties.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-primary font-medium">Rs.799</span>
+                            <button class="bg-primary text-white px-3 py-1 rounded text-sm !rounded-button whitespace-nowrap">Shop Now</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Gift Boxes -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-md hover:shadow-lg transition">
+                    <div class="h-48 overflow-hidden">
+                        <img src="https://readdy.ai/api/search-image?query=Elegant%20hazelnut%20gift%20boxes%20with%20premium%20packaging%2C%20showing%20assorted%20hazelnut%20products%20arranged%20beautifully%20inside%2C%20some%20boxes%20open%20and%20some%20closed%20with%20ribbons%2C%20soft%20natural%20lighting%2C%20high-quality%20product%20photography&width=600&height=400&seq=17&orientation=landscape" alt="Gift Boxes" class="w-full h-full object-cover object-top transition-transform duration-500 hover:scale-105">
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-semibold mb-2">Luxury Gift Boxes</h3>
+                        <p class="text-gray-600 text-sm mb-3">Beautifully packaged gift boxes featuring a selection of our finest hazelnut products, perfect for any occasion.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-primary font-medium">Rs.1499</span>
+                            <button class="bg-primary text-white px-3 py-1 rounded text-sm !rounded-button whitespace-nowrap">Shop Now</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Hazelnut Recipes -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-md hover:shadow-lg transition">
+                    <div class="h-48 overflow-hidden">
+                        <img src="https://readdy.ai/api/search-image?query=Gourmet%20dishes%20made%20with%20hazelnuts%2C%20including%20a%20hazelnut%20cake%2C%20hazelnut%20cookies%2C%20and%20a%20savory%20dish%20with%20hazelnuts%2C%20beautifully%20plated%20and%20arranged%20on%20a%20wooden%20table%2C%20soft%20natural%20lighting%2C%20high-quality%20food%20photography&width=600&height=400&seq=18&orientation=landscape" alt="Hazelnut Recipes" class="w-full h-full object-cover object-top transition-transform duration-500 hover:scale-105">
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-semibold mb-2">Hazelnut Recipe Ideas</h3>
+                        <p class="text-gray-600 text-sm mb-3">Discover delicious recipes featuring our hazelnuts, from desserts to savory dishes that will impress your guests.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-primary font-medium">Free Recipes</span>
+                            <button class="bg-primary text-white px-3 py-1 rounded text-sm !rounded-button whitespace-nowrap">Explore</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-12 text-center">
+                <button class="bg-white border border-primary text-primary px-8 py-3 rounded-lg font-medium hover:bg-gray-50 transition !rounded-button whitespace-nowrap">View All Delicacies</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sustainability Commitment -->
+    
+
+    <!-- Online Store -->
+    <section id="shop" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Shop Our Products</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Browse our selection of premium hazelnut products, delivered fresh to your door.</p>
+            </div>
+            
+            <div class="flex flex-col lg:flex-row gap-8">
+                <!-- Filters Sidebar -->
+                <div class="lg:w-1/4">
+                    <div class="bg-white rounded-lg shadow-md p-6 sticky top-24">
+                        <h3 class="font-semibold mb-4">Filter Products</h3>
+                        
+                        <div class="mb-6">
+                            <h4 class="font-medium mb-2">Categories</h4>
+                            <div class="space-y-2">
+                                <label class="custom-checkbox flex items-center">
+                                    Raw Hazelnuts
+                                    <input type="checkbox" checked>
+                                    <span class="checkmark"></span>
+                                </label>
+                                <label class="custom-checkbox flex items-center">
+                                    Roasted Hazelnuts
+                                    <input type="checkbox" checked>
+                                    <span class="checkmark"></span>
+                                </label>
+                                <label class="custom-checkbox flex items-center">
+                                    Flavored Hazelnuts
+                                    <input type="checkbox">
+                                    <span class="checkmark"></span>
+                                </label>
+                                <label class="custom-checkbox flex items-center">
+                                    Hazelnut Spreads
+                                    <input type="checkbox">
+                                    <span class="checkmark"></span>
+                                </label>
+                                <label class="custom-checkbox flex items-center">
+                                    Gift Sets
+                                    <input type="checkbox">
+                                    <span class="checkmark"></span>
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <div class="mb-6">
+                            <h4 class="font-medium mb-2">Price Range</h4>
+                            <input type="range" min="0" max="100" value="50" class="range-slider mb-2">
+                            <div class="flex justify-between text-sm text-gray-600">
+                                <span>$0</span>
+                                <span>$100</span>
+                            </div>
+                        </div>
+                        
+                        <div class="mb-6">
+                            <h4 class="font-medium mb-2">Dietary</h4>
+                            <div class="space-y-2">
+                                <label class="custom-checkbox flex items-center">
+                                    Organic
+                                    <input type="checkbox" checked>
+                                    <span class="checkmark"></span>
+                                </label>
+                                <label class="custom-checkbox flex items-center">
+                                    Gluten-Free
+                                    <input type="checkbox" checked>
+                                    <span class="checkmark"></span>
+                                </label>
+                                <label class="custom-checkbox flex items-center">
+                                    Vegan
+                                    <input type="checkbox">
+                                    <span class="checkmark"></span>
+                                </label>
+                                <label class="custom-checkbox flex items-center">
+                                    No Added Sugar
+                                    <input type="checkbox">
+                                    <span class="checkmark"></span>
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <h4 class="font-medium mb-2">Ratings</h4>
+                            <div class="space-y-2">
+                                <label class="custom-checkbox flex items-center">
+                                    <div class="flex text-yellow-400">
+                                        <i class="ri-star-fill"></i>
+                                        <i class="ri-star-fill"></i>
+                                        <i class="ri-star-fill"></i>
+                                        <i class="ri-star-fill"></i>
+                                        <i class="ri-star-fill"></i>
+                                    </div>
+                                    <input type="checkbox">
+                                    <span class="checkmark"></span>
+                                </label>
+                                <label class="custom-checkbox flex items-center">
+                                    <div class="flex text-yellow-400">
+                                        <i class="ri-star-fill"></i>
+                                        <i class="ri-star-fill"></i>
+                                        <i class="ri-star-fill"></i>
+                                        <i class="ri-star-fill"></i>
+                                        <i class="ri-star-line"></i>
+                                    </div>
+                                    <input type="checkbox" checked>
+                                    <span class="checkmark"></span>
+                                </label>
+                                <label class="custom-checkbox flex items-center">
+                                    <div class="flex text-yellow-400">
+                                        <i class="ri-star-fill"></i>
+                                        <i class="ri-star-fill"></i>
+                                        <i class="ri-star-fill"></i>
+                                        <i class="ri-star-line"></i>
+                                        <i class="ri-star-line"></i>
+                                    </div>
+                                    <input type="checkbox">
+                                    <span class="checkmark"></span>
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-6 pt-6 border-t border-gray-200">
+                            <button class="w-full bg-primary text-white py-2 rounded font-medium !rounded-button whitespace-nowrap">Apply Filters</button>
+                            <button class="w-full text-gray-500 py-2 mt-2 font-medium !rounded-button whitespace-nowrap">Reset</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Products Grid -->
+                <div class="lg:w-3/4">
+                    <div class="bg-white rounded-lg shadow-md p-4 mb-6">
+                        <div class="flex flex-col sm:flex-row justify-between items-center">
+                            <div class="mb-4 sm:mb-0">
+                                <span class="text-gray-600">Showing 12 of 36 products</span>
+                            </div>
+                            <div class="flex items-center">
+                                <span class="mr-2 text-gray-600">Sort by:</span>
+                                <div class="relative">
+                                    <button class="bg-gray-100 px-4 py-2 rounded flex items-center !rounded-button whitespace-nowrap" id="sortButton">
+                                        <span>Popularity</span>
+                                        <div class="w-5 h-5 ml-2 flex items-center justify-center">
+                                            <i class="ri-arrow-down-s-line"></i>
+                                        </div>
+                                    </button>
+                                    <div class="absolute right-0 mt-1 w-48 bg-white rounded shadow-lg z-10 hidden" id="sortDropdown">
+                                        <div class="py-1">
+                                            <a href="#" class="block px-4 py-2 text-gray-800 hover:bg-gray-100">Popularity</a>
+                                            <a href="#" class="block px-4 py-2 text-gray-800 hover:bg-gray-100">Price: Low to High</a>
+                                            <a href="#" class="block px-4 py-2 text-gray-800 hover:bg-gray-100">Price: High to Low</a>
+                                            <a href="#" class="block px-4 py-2 text-gray-800 hover:bg-gray-100">Newest First</a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="flex ml-4">
+                                    <button class="w-10 h-10 bg-gray-100 rounded-l flex items-center justify-center">
+                                        <i class="ri-layout-grid-line text-gray-600"></i>
+                                    </button>
+                                    <button class="w-10 h-10 bg-white border border-gray-200 rounded-r flex items-center justify-center">
+                                        <i class="ri-list-check text-gray-400"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                        <!-- Product 1 -->
+                        <div class="bg-white rounded-lg overflow-hidden shadow-md hover:shadow-lg transition">
+                            <div class="relative">
+                                <div class="absolute top-2 right-2 bg-primary text-white text-xs px-2 py-1 rounded">Bestseller</div>
+                                <div class="h-64 overflow-hidden">
+                                    <img src="https://readdy.ai/api/search-image?query=Organic%20raw%20hazelnuts%20in%20a%20glass%20jar%20with%20some%20hazelnuts%20scattered%20around%2C%20on%20a%20wooden%20surface%2C%20soft%20natural%20lighting%20showing%20the%20natural%20color%20and%20texture%2C%20high-quality%20product%20photography&width=600&height=600&seq=19&orientation=squarish" alt="Organic Raw Hazelnuts" class="w-full h-full object-cover object-top transition-transform duration-500 hover:scale-105">
+                                </div>
+                                <button class="absolute top-2 left-2 w-8 h-8 bg-white rounded-full flex items-center justify-center text-gray-400 hover:text-primary transition">
+                                    <i class="ri-heart-line"></i>
+                                </button>
+                                <button class="absolute bottom-4 right-4 w-10 h-10 bg-white rounded-full shadow-md flex items-center justify-center text-primary hover:bg-primary hover:text-white transition">
+                                    <i class="ri-eye-line"></i>
+                                </button>
+                            </div>
+                            <div class="p-4">
+                                <div class="flex text-yellow-400 mb-2">
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-half-fill"></i>
+                                    <span class="text-gray-500 text-sm ml-1">(128)</span>
+                                </div>
+                                <h3 class="font-medium mb-1">Organic Raw Hazelnuts</h3>
+                                <p class="text-gray-500 text-sm mb-2">250g Jar</p>
+                                <div class="flex justify-between items-center">
+                                    <span class="font-semibold">Rs.399</span>
+                                    <button class="bg-primary text-white p-2 rounded !rounded-button whitespace-nowrap">Add to Cart</button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Product 2 -->
+                        <div class="bg-white rounded-lg overflow-hidden shadow-md hover:shadow-lg transition">
+                            <div class="relative">
+                                <div class="absolute top-2 right-2 bg-green-500 text-white text-xs px-2 py-1 rounded">Organic</div>
+                                <div class="h-64 overflow-hidden">
+                                    <img src="https://readdy.ai/api/search-image?query=Roasted%20hazelnuts%20in%20an%20elegant%20glass%20jar%20with%20some%20hazelnuts%20scattered%20around%2C%20on%20a%20marble%20surface%2C%20soft%20natural%20lighting%20showing%20the%20rich%20brown%20color%2C%20high-quality%20product%20photography&width=600&height=600&seq=20&orientation=squarish" alt="Roasted Hazelnuts" class="w-full h-full object-cover object-top transition-transform duration-500 hover:scale-105">
+                                </div>
+                                <button class="absolute top-2 left-2 w-8 h-8 bg-white rounded-full flex items-center justify-center text-gray-400 hover:text-primary transition">
+                                    <i class="ri-heart-line"></i>
+                                </button>
+                                <button class="absolute bottom-4 right-4 w-10 h-10 bg-white rounded-full shadow-md flex items-center justify-center text-primary hover:bg-primary hover:text-white transition">
+                                    <i class="ri-eye-line"></i>
+                                </button>
+                            </div>
+                            <div class="p-4">
+                                <div class="flex text-yellow-400 mb-2">
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-line"></i>
+                                    <span class="text-gray-500 text-sm ml-1">(96)</span>
+                                </div>
+                                <h3 class="font-medium mb-1">Roasted Hazelnuts</h3>
+                                <p class="text-gray-500 text-sm mb-2">300g Jar</p>
+                                <div class="flex justify-between items-center">
+                                    <span class="font-semibold">Rs.499</span>
+                                    <button class="bg-primary text-white p-2 rounded !rounded-button whitespace-nowrap">Add to Cart</button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Product 3 -->
+                        <div class="bg-white rounded-lg overflow-hidden shadow-md hover:shadow-lg transition">
+                            <div class="relative">
+                                <div class="absolute top-2 right-2 bg-blue-500 text-white text-xs px-2 py-1 rounded">New</div>
+                                <div class="h-64 overflow-hidden">
+                                    <img src="https://readdy.ai/api/search-image?query=Caramelized%20hazelnuts%20in%20an%20elegant%20glass%20jar%20with%20some%20loose%20on%20a%20wooden%20surface%2C%20showing%20the%20glossy%20caramel%20coating%2C%20soft%20natural%20lighting%2C%20high-quality%20product%20photography&width=600&height=600&seq=21&orientation=squarish" alt="Caramelized Hazelnuts" class="w-full h-full object-cover object-top transition-transform duration-500 hover:scale-105">
+                                </div>
+                                <button class="absolute top-2 left-2 w-8 h-8 bg-white rounded-full flex items-center justify-center text-gray-400 hover:text-primary transition">
+                                    <i class="ri-heart-line"></i>
+                                </button>
+                                <button class="absolute bottom-4 right-4 w-10 h-10 bg-white rounded-full shadow-md flex items-center justify-center text-primary hover:bg-primary hover:text-white transition">
+                                    <i class="ri-eye-line"></i>
+                                </button>
+                            </div>
+                            <div class="p-4">
+                                <div class="flex text-yellow-400 mb-2">
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-half-fill"></i>
+                                    <span class="text-gray-500 text-sm ml-1">(64)</span>
+                                </div>
+                                <h3 class="font-medium mb-1">Caramelized Hazelnuts</h3>
+                                <p class="text-gray-500 text-sm mb-2">200g Jar</p>
+                                <div class="flex justify-between items-center">
+                                    <span class="font-semibold">Rs.499</span>
+                                    <button class="bg-primary text-white p-2 rounded !rounded-button whitespace-nowrap">Add to Cart</button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Product 4 -->
+                        <div class="bg-white rounded-lg overflow-hidden shadow-md hover:shadow-lg transition">
+                            <div class="relative">
+                                <div class="h-64 overflow-hidden">
+                                    <img src="https://readdy.ai/api/search-image?query=Hazelnut%20chocolate%20spread%20in%20an%20elegant%20glass%20jar%20with%20a%20wooden%20spoon%2C%20some%20hazelnuts%20and%20chocolate%20pieces%20scattered%20around%2C%20on%20a%20marble%20surface%2C%20soft%20natural%20lighting%2C%20high-quality%20product%20photography&width=600&height=600&seq=22&orientation=squarish" alt="Hazelnut Chocolate Spread" class="w-full h-full object-cover object-top transition-transform duration-500 hover:scale-105">
+                                </div>
+                                <button class="absolute top-2 left-2 w-8 h-8 bg-white rounded-full flex items-center justify-center text-gray-400 hover:text-primary transition">
+                                    <i class="ri-heart-line"></i>
+                                </button>
+                                <button class="absolute bottom-4 right-4 w-10 h-10 bg-white rounded-full shadow-md flex items-center justify-center text-primary hover:bg-primary hover:text-white transition">
+                                    <i class="ri-eye-line"></i>
+                                </button>
+                            </div>
+                            <div class="p-4">
+                                <div class="flex text-yellow-400 mb-2">
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <span class="text-gray-500 text-sm ml-1">(256)</span>
+                                </div>
+                                <h3 class="font-medium mb-1">Hazelnut Chocolate Spread</h3>
+                                <p class="text-gray-500 text-sm mb-2">350g Jar</p>
+                                <div class="flex justify-between items-center">
+                                    <span class="font-semibold">Rs.499</span>
+                                    <button class="bg-primary text-white p-2 rounded !rounded-button whitespace-nowrap">Add to Cart</button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Product 5 -->
+                        <div class="bg-white rounded-lg overflow-hidden shadow-md hover:shadow-lg transition">
+                            <div class="relative">
+                                <div class="absolute top-2 right-2 bg-primary text-white text-xs px-2 py-1 rounded">Bestseller</div>
+                                <div class="h-64 overflow-hidden">
+                                    <img src="https://readdy.ai/api/search-image?query=Chocolate%20covered%20hazelnuts%20in%20an%20elegant%20gift%20box%2C%20some%20loose%20on%20a%20marble%20surface%2C%20showing%20the%20glossy%20chocolate%20coating%2C%20soft%20natural%20lighting%2C%20high-quality%20product%20photography&width=600&height=600&seq=23&orientation=squarish" alt="Chocolate Covered Hazelnuts" class="w-full h-full object-cover object-top transition-transform duration-500 hover:scale-105">
+                                </div>
+                                <button class="absolute top-2 left-2 w-8 h-8 bg-white rounded-full flex items-center justify-center text-gray-400 hover:text-primary transition">
+                                    <i class="ri-heart-line"></i>
+                                </button>
+                                <button class="absolute bottom-4 right-4 w-10 h-10 bg-white rounded-full shadow-md flex items-center justify-center text-primary hover:bg-primary hover:text-white transition">
+                                    <i class="ri-eye-line"></i>
+                                </button>
+                            </div>
+                            <div class="p-4">
+                                <div class="flex text-yellow-400 mb-2">
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-line"></i>
+                                    <span class="text-gray-500 text-sm ml-1">(92)</span>
+                                </div>
+                                <h3 class="font-medium mb-1">Chocolate Covered Hazelnuts</h3>
+                                <p class="text-gray-500 text-sm mb-2">200g Box</p>
+                                <div class="flex justify-between items-center">
+                                    <span class="font-semibold">Rs.399</span>
+                                    <button class="bg-primary text-white p-2 rounded !rounded-button whitespace-nowrap">Add to Cart</button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Product 6 -->
+                        <div class="bg-white rounded-lg overflow-hidden shadow-md hover:shadow-lg transition">
+                            <div class="relative">
+                                <div class="absolute top-2 right-2 bg-green-500 text-white text-xs px-2 py-1 rounded">Organic</div>
+                                <div class="h-64 overflow-hidden">
+                                    <img src="https://readdy.ai/api/search-image?query=Hazelnut%20butter%20in%20an%20elegant%20glass%20jar%20with%20a%20wooden%20lid%2C%20some%20hazelnuts%20scattered%20around%2C%20on%20a%20wooden%20surface%2C%20soft%20natural%20lighting%20showing%20the%20creamy%20texture%2C%20high-quality%20product%20photography&width=600&height=600&seq=24&orientation=squarish" alt="Hazelnut Butter" class="w-full h-full object-cover object-top transition-transform duration-500 hover:scale-105">
+                                </div>
+                                <button class="absolute top-2 left-2 w-8 h-8 bg-white rounded-full flex items-center justify-center text-gray-400 hover:text-primary transition">
+                                    <i class="ri-heart-line"></i>
+                                </button>
+                                <button class="absolute bottom-4 right-4 w-10 h-10 bg-white rounded-full shadow-md flex items-center justify-center text-primary hover:bg-primary hover:text-white transition">
+                                    <i class="ri-eye-line"></i>
+                                </button>
+                            </div>
+                            <div class="p-4">
+                                <div class="flex text-yellow-400 mb-2">
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-half-fill"></i>
+                                    <span class="text-gray-500 text-sm ml-1">(168)</span>
+                                </div>
+                                <h3 class="font-medium mb-1">Hazelnut Butter</h3>
+                                <p class="text-gray-500 text-sm mb-2">300g Jar</p>
+                                <div class="flex justify-between items-center">
+                                    <span class="font-semibold">Rs.699</span>
+                                    <button class="bg-primary text-white p-2 rounded !rounded-button whitespace-nowrap">Add to Cart</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-8 flex justify-center">
+                        <button class="bg-white border border-gray-300 text-gray-700 px-8 py-3 rounded-lg font-medium hover:bg-gray-50 transition !rounded-button whitespace-nowrap">Load More Products</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gift Section -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Perfect Gifts for Every Occasion</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Discover our curated gift selections, perfect for sharing the joy of premium hazelnuts with your loved ones.</p>
+            </div>
+            
+            <div class="flex flex-col md:flex-row gap-8">
+                <!-- Gift Builder -->
+                <div class="md:w-1/2 bg-gray-50 rounded-lg p-6 shadow-md">
+                    <h3 class="text-2xl font-semibold mb-4">Custom Gift Box Builder</h3>
+                    <p class="text-gray-600 mb-6">Create a personalized gift box by selecting your favorite hazelnut products.</p>
+                    
+                    <div class="space-y-6">
+                        <div>
+                            <h4 class="font-medium mb-3">1. Choose Your Box</h4>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div class="border border-gray-200 rounded p-3 cursor-pointer hover:border-primary transition flex items-center">
+                                    <div class="w-6 h-6 flex items-center justify-center mr-3">
+                                        <i class="ri-checkbox-circle-fill text-primary"></i>
+                                    </div>
+                                    <div>
+                                        <h5 class="font-medium">Standard Box</h5>
+                                        <p class="text-sm text-gray-500">Fits 3-4 items</p>
+                                    </div>
+                                </div>
+                                <div class="border border-gray-200 rounded p-3 cursor-pointer hover:border-primary transition flex items-center">
+                                    <div class="w-6 h-6 flex items-center justify-center mr-3">
+                                        <i class="ri-checkbox-circle-line text-gray-400"></i>
+                                    </div>
+                                    <div>
+                                        <h5 class="font-medium">Luxury Box</h5>
+                                        <p class="text-sm text-gray-500">Fits 5-6 items</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <h4 class="font-medium mb-3">2. Select Products</h4>
+                            <div class="space-y-2">
+                                <label class="custom-checkbox flex items-center justify-between border border-gray-200 rounded p-3 cursor-pointer hover:border-primary transition">
+                                    <div class="flex items-center">
+                                        <span>Roasted Hazelnuts (250g)</span>
+                                    </div>
+                                    <div class="flex items-center">
+                                        <span class="text-gray-600 mr-4">Rs.399</span>
+                                        <input type="checkbox" checked>
+                                        <span class="checkmark"></span>
+                                    </div>
+                                </label>
+                                <label class="custom-checkbox flex items-center justify-between border border-gray-200 rounded p-3 cursor-pointer hover:border-primary transition">
+                                    <div class="flex items-center">
+                                        <span>Hazelnut Chocolate Spread (350g)</span>
+                                    </div>
+                                    <div class="flex items-center">
+                                        <span class="text-gray-600 mr-4">Rs.499</span>
+                                        <input type="checkbox" checked>
+                                        <span class="checkmark"></span>
+                                    </div>
+                                </label>
+                                <label class="custom-checkbox flex items-center justify-between border border-gray-200 rounded p-3 cursor-pointer hover:border-primary transition">
+                                    <div class="flex items-center">
+                                        <span>Chocolate Covered Hazelnuts (200g)</span>
+                                    </div>
+                                    <div class="flex items-center">
+                                        <span class="text-gray-600 mr-4">Rs.399</span>
+                                        <input type="checkbox">
+                                        <span class="checkmark"></span>
+                                    </div>
+                                </label>
+                                <label class="custom-checkbox flex items-center justify-between border border-gray-200 rounded p-3 cursor-pointer hover:border-primary transition">
+                                    <div class="flex items-center">
+                                        <span>Hazelnut Butter (300g)</span>
+                                    </div>
+                                    <div class="flex items-center">
+                                        <span class="text-gray-600 mr-4">Rs.699</span>
+                                        <input type="checkbox">
+                                        <span class="checkmark"></span>
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <h4 class="font-medium mb-3">3. Gift Options</h4>
+                            <div class="space-y-4">
+                                <div class="flex items-center">
+                                    <label class="switch mr-3">
+                                        <input type="checkbox" checked>
+                                        <span class="slider"></span>
+                                    </label>
+                                    <div>
+                                        <h5 class="font-medium">Gift Wrapping</h5>
+                                        <p class="text-sm text-gray-500">Premium paper with ribbon (+Rs 250)</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-center">
+                                    <label class="switch mr-3">
+                                        <input type="checkbox">
+                                        <span class="slider"></span>
+                                    </label>
+                                    <div>
+                                        <h5 class="font-medium">Personalized Message</h5>
+                                        <p class="text-sm text-gray-500">Add a custom note (Free)</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="pt-4 border-t border-gray-200">
+                            <div class="flex justify-between mb-2">
+                                <span>Subtotal:</span>
+                                <span class="font-medium">Rs.898</span>
+                            </div>
+                            <div class="flex justify-between mb-2">
+                                <span>Gift Wrapping:</span>
+                                <span class="font-medium">Rs.250</span>
+                            </div>
+                            <div class="flex justify-between mb-4 pt-2 border-t border-gray-200">
+                                <span class="font-semibold">Total:</span>
+                                <span class="font-semibold">Rs.1148</span>
+                            </div>
+                            <button class="w-full bg-primary text-white py-3 rounded font-medium !rounded-button whitespace-nowrap">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Seasonal Gifts -->
+                <div class="md:w-1/2">
+                    <h3 class="text-2xl font-semibold mb-6">Seasonal Gift Collections</h3>
+                    
+                    <div class="space-y-6">
+                        <!-- Spring Collection -->
+                        <div class="bg-white rounded-lg overflow-hidden shadow-md hover:shadow-lg transition">
+                            <div class="flex flex-col sm:flex-row">
+                                <div class="sm:w-1/3">
+                                    <img src="https://readdy.ai/api/search-image?query=Spring%20themed%20gift%20basket%20with%20hazelnut%20products%2C%20decorated%20with%20pastel%20colors%2C%20fresh%20flowers%2C%20and%20spring%20elements%2C%20arranged%20beautifully%2C%20soft%20natural%20lighting%2C%20high-quality%20product%20photography&width=400&height=400&seq=25&orientation=squarish" alt="Spring Collection" class="w-full h-full object-cover">
+                                </div>
+                                <div class="sm:w-2/3 p-4">
+                                    <div class="flex justify-between items-start mb-2">
+                                        <h4 class="font-semibold">Spring Awakening Collection</h4>
+                                        <span class="text-primary font-medium">Rs.1499</span>
+                                    </div>
+                                    <p class="text-gray-600 text-sm mb-3">A refreshing selection of hazelnut treats in a beautiful spring-themed basket, perfect for celebrating new beginnings.</p>
+                                    <div class="flex items-center text-sm text-gray-500 mb-4">
+                                        <div class="w-5 h-5 flex items-center justify-center mr-1">
+                                            <i class="ri-gift-line"></i>
+                                        </div>
+                                        <span>Includes 5 premium products</span>
+                                    </div>
+                                    <button class="bg-primary text-white px-4 py-2 rounded text-sm !rounded-button whitespace-nowrap">Add to Cart</button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Summer Collection -->
+                        <div class="bg-white rounded-lg overflow-hidden shadow-md hover:shadow-lg transition">
+                            <div class="flex flex-col sm:flex-row">
+                                <div class="sm:w-1/3">
+                                    <img src="https://readdy.ai/api/search-image?query=Summer%20themed%20gift%20basket%20with%20hazelnut%20products%2C%20decorated%20with%20bright%20colors%2C%20summer%20fruits%2C%20and%20sunny%20elements%2C%20arranged%20beautifully%2C%20soft%20natural%20lighting%2C%20high-quality%20product%20photography&width=400&height=400&seq=26&orientation=squarish" alt="Summer Collection" class="w-full h-full object-cover">
+                                </div>
+                                <div class="sm:w-2/3 p-4">
+                                    <div class="flex justify-between items-start mb-2">
+                                        <h4 class="font-semibold">Summer Delight Collection</h4>
+                                        <span class="text-primary font-medium">Rs.1599</span>
+                                    </div>
+                                    <p class="text-gray-600 text-sm mb-3">Bright and refreshing hazelnut treats perfect for summer gatherings, picnics, and outdoor celebrations.</p>
+                                    <div class="flex items-center text-sm text-gray-500 mb-4">
+                                        <div class="w-5 h-5 flex items-center justify-center mr-1">
+                                            <i class="ri-gift-line"></i>
+                                        </div>
+                                        <span>Includes 6 premium products</span>
+                                    </div>
+                                    <button class="bg-primary text-white px-4 py-2 rounded text-sm !rounded-button whitespace-nowrap">Add to Cart</button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Corporate Gifting -->
+                        <div class="bg-gray-50 rounded-lg p-6 shadow-md">
+                            <h4 class="font-semibold mb-4">Corporate Gifting Solutions</h4>
+                            <p class="text-gray-600 mb-4">Impress your clients and employees with premium hazelnut gift sets customized with your company logo.</p>
+                            <div class="flex flex-col sm:flex-row gap-4 mb-4">
+                                <div class="sm:w-1/2">
+                                    <div class="flex items-center text-sm text-gray-600 mb-2">
+                                        <div class="w-5 h-5 flex items-center justify-center mr-2">
+                                            <i class="ri-check-line text-primary"></i>
+                                        </div>
+                                        <span>Bulk order discounts</span>
+                                    </div>
+                                    <div class="flex items-center text-sm text-gray-600 mb-2">
+                                        <div class="w-5 h-5 flex items-center justify-center mr-2">
+                                            <i class="ri-check-line text-primary"></i>
+                                        </div>
+                                        <span>Custom packaging</span>
+                                    </div>
+                                    <div class="flex items-center text-sm text-gray-600">
+                                        <div class="w-5 h-5 flex items-center justify-center mr-2">
+                                            <i class="ri-check-line text-primary"></i>
+                                        </div>
+                                        <span>Worldwide shipping</span>
+                                    </div>
+                                </div>
+                                <div class="sm:w-1/2">
+                                    <div class="flex items-center text-sm text-gray-600 mb-2">
+                                        <div class="w-5 h-5 flex items-center justify-center mr-2">
+                                            <i class="ri-check-line text-primary"></i>
+                                        </div>
+                                        <span>Personalized messages</span>
+                                    </div>
+                                    <div class="flex items-center text-sm text-gray-600 mb-2">
+                                        <div class="w-5 h-5 flex items-center justify-center mr-2">
+                                            <i class="ri-check-line text-primary"></i>
+                                        </div>
+                                        <span>Company branding</span>
+                                    </div>
+                                    <div class="flex items-center text-sm text-gray-600">
+                                        <div class="w-5 h-5 flex items-center justify-center mr-2">
+                                            <i class="ri-check-line text-primary"></i>
+                                        </div>
+                                        <span>Dedicated account manager</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <button class="bg-primary text-white px-4 py-2 rounded text-sm !rounded-button whitespace-nowrap">Request a Quote</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Newsletter & CTA -->
+    <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="bg-primary bg-opacity-10 rounded-2xl p-8 md:p-12">
+                <div class="flex flex-col md:flex-row items-center justify-between">
+                    <div class="md:w-1/2 mb-8 md:mb-0">
+                        <h2 class="text-3xl font-bold mb-4 text-gray-900">Join Our Hazelnut Community</h2>
+                        <p class="text-gray-700 mb-6">Subscribe to our newsletter for exclusive offers, recipes, and hazelnut inspiration delivered to your inbox.</p>
+                        <div class="flex flex-col sm:flex-row gap-3">
+                            <input type="email" placeholder="Your email address" class="flex-grow px-4 py-3 rounded border-none focus:outline-none focus:ring-2 focus:ring-primary">
+                            <button class="bg-primary text-white px-6 py-3 rounded font-medium !rounded-button whitespace-nowrap">Subscribe</button>
+                        </div>
+                        <p class="text-sm text-gray-500 mt-3">By subscribing, you agree to our Privacy Policy. We promise not to spam!</p>
+                    </div>
+                    <div class="md:w-1/3">
+                        <img src="https://readdy.ai/api/search-image?query=Elegant%20newsletter%20subscription%20concept%20with%20hazelnuts%2C%20a%20tablet%20or%20phone%20showing%20an%20email%2C%20and%20some%20hazelnut%20products%20in%20the%20background%2C%20soft%20natural%20lighting%2C%20high-quality%20lifestyle%20photography&width=600&height=400&seq=27&orientation=landscape" alt="Newsletter Subscription" class="rounded-lg shadow-md w-full">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="bg-gray-900 text-white pt-16 pb-8">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+                <!-- Company Info -->
+                <div>
+                    <!-- <a href="#" class="font-['Pacifico'] text-2xl text-white mb-4 inline-block">logo</a> -->
+                    <p class="text-gray-400 mb-4">Premium hazelnuts grown with passion and processed with precision since 1985.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <div class="w-10 h-10 flex items-center justify-center">
+                                <i class="ri-facebook-fill"></i>
+                            </div>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <div class="w-10 h-10 flex items-center justify-center">
+                                <i class="ri-instagram-fill"></i>
+                            </div>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <div class="w-10 h-10 flex items-center justify-center">
+                                <i class="ri-twitter-x-fill"></i>
+                            </div>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <div class="w-10 h-10 flex items-center justify-center">
+                                <i class="ri-pinterest-fill"></i>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Quick Links -->
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Quick Links</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">About Us</a></li>
+                        <li><a href="#products" class="text-gray-400 hover:text-white transition">Products</a></li>
+                        <li><a href="#process" class="text-gray-400 hover:text-white transition">Our Process</a></li>
+                        <li><a href="#sustainability" class="text-gray-400 hover:text-white transition">Sustainability</a></li>
+                        <li><a href="#shop" class="text-gray-400 hover:text-white transition">Shop</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Blog</a></li>
+                        <li><a href="#contact" class="text-gray-400 hover:text-white transition">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Customer Service -->
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Customer Service</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Shipping & Returns</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">FAQ</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Terms & Conditions</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Privacy Policy</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Payment Methods</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Track Your Order</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Contact Info -->
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Contact Us</h3>
+                    <ul class="space-y-3">
+                        <li class="flex">
+                            <div class="w-5 h-5 flex items-center justify-center mr-3 mt-1">
+                                <i class="ri-map-pin-line"></i>
+                            </div>
+                            <span class="text-gray-400">B-192, Aliganj Main Rd, opp. Ram Krishna Math, Nirala Nagar, Lucknow, Uttar Pradesh 226020.</span>
+                        </li>
+                        <li class="flex">
+                            <div class="w-5 h-5 flex items-center justify-center mr-3">
+                                <i class="ri-phone-line"></i>
+                            </div>
+                            <span class="text-gray-400">+917084400400</span>
+                        </li>
+                        <li class="flex">
+                            <div class="w-5 h-5 flex items-center justify-center mr-3">
+                                <i class="ri-mail-line"></i>
+                            </div>
+                            <span class="text-gray-400">info@hazelnutfactory.com</span>
+                        </li>
+                        <li class="flex">
+                            <div class="w-5 h-5 flex items-center justify-center mr-3">
+                                <i class="ri-time-line"></i>
+                            </div>
+                            <span class="text-gray-400">Mon-Fri: 9am-5pm EST</span>
+                        </li>
+                    </ul>
+                    
+                    <div class="mt-6">
+                        <h4 class="font-medium mb-2">We Accept</h4>
+                        <div class="flex space-x-3">
+                            <div class="w-10 h-6 flex items-center justify-center">
+                                <i class="ri-visa-fill text-xl"></i>
+                            </div>
+                            <div class="w-10 h-6 flex items-center justify-center">
+                                <i class="ri-mastercard-fill text-xl"></i>
+                            </div>
+                            <div class="w-10 h-6 flex items-center justify-center">
+                                <i class="ri-paypal-fill text-xl"></i>
+                            </div>
+                            <div class="w-10 h-6 flex items-center justify-center">
+                                <i class="ri-apple-fill text-xl"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 pt-8">
+                <div class="flex flex-col md:flex-row justify-between items-center">
+                    <p class="text-gray-500 mb-4 md:mb-0">© 2025 Hazelnut Factory. All rights reserved.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-500 hover:text-white transition">Terms</a>
+                        <a href="#" class="text-gray-500 hover:text-white transition">Privacy</a>
+                        <a href="#" class="text-gray-500 hover:text-white transition">Cookies</a>
+                        <a href="#" class="text-gray-500 hover:text-white transition">Sitemap</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Quick View Modal -->
+    <div class="fixed inset-0 bg-black bg-opacity-50 z-50 hidden items-center justify-center" id="quickViewModal">
+        <div class="bg-white rounded-lg w-full max-w-4xl mx-4 overflow-hidden">
+            <div class="flex flex-col md:flex-row">
+                <div class="md:w-1/2 p-6">
+                    <img src="https://readdy.ai/api/search-image?query=Premium%20organic%20roasted%20hazelnuts%20in%20a%20glass%20jar%20with%20a%20wooden%20lid%2C%20arranged%20on%20a%20rustic%20wooden%20surface%20with%20some%20loose%20hazelnuts%20around%20it%2C%20soft%20natural%20lighting%2C%20high-quality%20product%20photography&width=600&height=600&seq=28&orientation=squarish" alt="Organic Roasted Hazelnuts" class="w-full h-auto rounded-lg">
+                </div>
+                <div class="md:w-1/2 p-6">
+                    <div class="flex justify-between items-start mb-4">
+                        <h3 class="text-2xl font-semibold">Organic Roasted Hazelnuts</h3>
+                        <button class="w-8 h-8 flex items-center justify-center" id="closeQuickView">
+                            <i class="ri-close-line text-2xl"></i>
+                        </button>
+                    </div>
+                    
+                    <div class="flex text-yellow-400 mb-2">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-half-fill"></i>
+                        <span class="text-gray-500 text-sm ml-1">(128 reviews)</span>
+                    </div>
+                    
+                    <p class="text-2xl font-bold text-primary mb-4">Rs.</p>
+                    
+                    <p class="text-gray-600 mb-4">Our organic roasted hazelnuts are carefully selected and slow-roasted to perfection to bring out their rich, natural flavor. Perfect for snacking, baking, or adding to your favorite recipes.</p>
+                    
+                    <div class="mb-4">
+                        <h4 class="font-medium mb-2">Size</h4>
+                        <div class="flex space-x-3">
+                            <button class="px-4 py-2 border border-gray-300 rounded-lg hover:border-primary transition !rounded-button whitespace-nowrap">100g</button>
+                            <button class="px-4 py-2 bg-primary text-white rounded-lg !rounded-button whitespace-nowrap">250g</button>
+                            <button class="px-4 py-2 border border-gray-300 rounded-lg hover:border-primary transition !rounded-button whitespace-nowrap">500g</button>
+                        </div>
+                    </div>
+                    
+                    <div class="mb-6">
+                        <h4 class="font-medium mb-2">Quantity</h4>
+                        <div class="flex">
+                            <button class="w-10 h-10 border border-gray-300 rounded-l-lg flex items-center justify-center">
+                                <i class="ri-subtract-line"></i>
+                            </button>
+                            <input type="number" value="1" min="1" class="w-16 h-10 border-t border-b border-gray-300 text-center">
+                            <button class="w-10 h-10 border border-gray-300 rounded-r-lg flex items-center justify-center">
+                                <i class="ri-add-line"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="flex space-x-4 mb-6">
+                        <button class="flex-grow bg-primary text-white py-3 rounded-lg font-medium !rounded-button whitespace-nowrap">Add to Cart</button>
+                        <button class="w-12 h-12 border border-gray-300 rounded-lg flex items-center justify-center hover:border-primary transition">
+                            <i class="ri-heart-line text-gray-600"></i>
+                        </button>
+                    </div>
+                    
+                    <div class="flex items-center text-sm text-gray-600">
+                        <div class="w-5 h-5 flex items-center justify-center mr-2">
+                            <i class="ri-truck-line"></i>
+                        </div>
+                        <span>Free shipping on orders over $50</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Newsletter Popup -->
+    
+<script src="script.js"></script>
+</body>
+</html>
